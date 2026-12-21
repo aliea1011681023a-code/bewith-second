@@ -1,0 +1,92 @@
+[
+	{
+		"image":"images/xun.jpeg",
+		"title":"Xun",
+		"material":"江蕁",
+		"size":"Leader,Dance",
+		"year":"1999",
+		"type":"sea"
+	},
+
+	{
+		"image":"images/zora.jpeg",
+		"title":"Zora",
+		"material":"權恩智",
+		"size":"Rap",
+		"year":"2000",
+		"type":"sea"
+	},
+
+	{
+		"image":"images/eian.jpeg",
+		"title":"Eian",
+		"material":"都繪安",
+		"size":"Rap",
+		"year":"2001",
+		"type":"sea"
+	},
+
+    {
+		"image":"images/yan.jpeg",
+		"title":"Yan",
+		"material":"林烟",
+		"size":"Vocal",
+		"year":"2001",
+		"type":"sea"
+	},
+
+    {
+		"image":"images/jiyeon.jpeg",
+		"title":"Jiyeon",
+		"material":"申知妍",
+		"size":"Dance",
+		"year":"2003",
+		"type":"sea"
+	},
+
+    {
+		"image":"images/M.Y.jpg",
+		"title":"Bewith - The First Mini Album 'M.Y'",
+		"material":"",
+		"size":"",
+		"year":"2016",
+		"type":"insect"
+	},
+
+    {
+		"image":"images/Life.jpg",
+		"title":"Bewith - The First Album 'Life'",
+		"material":"",
+		"size":"",
+		"year":"2016",
+		"type":"insect"
+	},
+
+    {
+		"image":"images/Crown.jpg",
+		"title":"Bewith - The Second Mini Album 'Crown'",
+		"material":"",
+		"size":"",
+		"year":"2017",
+		"type":"insect"
+	},
+
+    {
+		"image":"images/f1.jpg",
+		"title":"花朵",
+		"material":"照片",
+		"s":"20 x 30 cm",
+		"year":"2025",
+		"type":"flower"
+	},
+    
+    {
+		"image":"images/f2.jpg",
+		"title":"橡果實",
+		"material":"照片",
+		"size":"20 x 30 cm",
+		"year":"2026",
+		"type":"flower"
+	}
+]
+

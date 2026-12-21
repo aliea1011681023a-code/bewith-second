@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+    --white:rgba(255, 255, 255, 1);
+    --white_alpha:rgba(255, 255, 255, 0.3);
+
+    --themecolor:rgba(254, 250, 224, 1);
+    --themecolor_dark:rgba(38, 50, 22, 1);
+    
+    --textcolor:rgba(188, 108, 37, 1);
+    --textcolor_l:rgba(188, 108, 37, .3);
+    --textcolor_d:rgba(60, 42, 28, 1);
+    --textcolor_h:rgb(183, 44, 44);
+    --textshadow:rgba(60, 42, 28, 0.5);
+
+    --swiper-theme-color:rgba(188, 108, 37, 1);
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    font-size: 1.3rem;
+    color:var(--textcolor);
+    background: var(--themecolor);
+    font-family: "Playfair Display", serif;
+}
+
+::selection{
+    background: var(--textcolor_h);
+    color: var(--white);
+}
+
+a{
+    text-decoration: none;
+    color: var(--textcolor);
+    display: inline-block;
+}
+
+a:hover{
+    color: var(--textcolor_h);
+}
+
+/*header*/
+header{
+    width: 100%;
+    height: auto;
+    display:flex;
+}
+
+/*logo*/
+.logo{
+    flex:1;
+    text-align: center;
+}
+
+.logo img{
+    width: 8%;
+    padding:10px;
+}
+
+/*nav*/
+nav{
+    flex:0 0 100%;
+    text-align: center;
+
+    position: sticky;
+    top:0;
+    z-index: 1000000;
+
+    background: var(--themecolor_dark);
+    display: flex;
+    justify-content:center;
+}
+
+nav a{
+    flex:0 0 10%;
+    padding: 15px;
+    font-weight: bold;
+}
+
+/*swiper*/
+.swiper{
+    width: 100%;
+    height: 60vh;
+}
+
+.swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide h1{
+    position: absolute;
+    top:18%;
+	left:50%;
+	transform: translate(-50%, -50%);
+
+    font-family: "Playfair Display", serif;
+    font-size: 150px;
+    color:var(--white_alpha);
+    text-shadow: 0 4px 24px var(--textshadow);
+}
+
+.swiper-slide img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-pagination-bullet{
+    width: 20px;
+    height: 20px;
+}
+
+/*section*/
+section{
+    display:flex;
+    flex-direction: column;
+
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+section h1{
+    flex:1;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    color: var(--themecolor_dark)
+}
+
+section p{
+    flex:0 0 100%;
+    color: var(--themecolor_dark);
+    text-align: center;
+}
+
+/*aside*/
+aside{
+    flex:1;
+    display:flex;
+    line-height: 3em;
+    color: var(--themecolor_dark);
+}
+
+aside .list{
+    flex:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: solid 5px var(--themecolor_dark);
+}
+
+.list:hover{
+    border-top: solid 5px var(--textcolor_h);
+	cursor:pointer;
+}
+
+aside .ch_bg{
+	border-top: solid 5px var(--themecolor_dark);
+}
+
+/*article*/
+.rwd{
+    display: flex;
+}
+
+.article2{
+	flex:0 0 100%;
+	margin:auto;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+    display:flex;
+}
+
+.a_left{
+    flex:1;
+    background:rgba(255, 255, 255, 0.5);
+}
+
+.a_left img{
+	float:left;
+    width: 100%;
+    height:100%;
+	object-fit: cover;
+    object-position: bottom;
+}
+
+.a_right{
+	flex:1;
+    float:left;
+	width:50%;
+    height:100%;
+	padding: 4%;
+	box-sizing:border-box;
+	background:rgba(255, 255, 255, 0.5);
+	color: var(--themecolor_dark);
+	text-align:left;
+    line-height: 2rem;
+    font-size: 1rem;
+}
+
+.a_right p{
+	text-align:left;
+}
+
+article{
+	flex:1;
+    height: auto;
+    overflow: hidden;
+}
+
+/*content*/
+.content{
+    width:100%;
+    height:auto;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/*card*/
+.card{
+	flex: 0 0 calc((100% - 10px *2)/3);
+	cursor:pointer;
+    overflow: hidden;
+    padding: 10px;
+    box-sizing: border-box;
+    transition: transform .4s ease, box-shadow .4s ease;
+    background:rgba(255, 255, 255, 0.5);
+}
+
+.card .imgbox{
+	width:100%;
+    aspect-ratio: 1/1;
+	overflow:hidden;
+}
+
+.card img{
+    display: block;
+	width:100%;
+    height:100%;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 2px 2px 20px var(--textshadow);
+}
+
+.card h3{
+    line-height: 1em;
+}
+
+.card span{
+    font-size: clamp(0.5rem, 1rem, 2rem); 
+    line-height: 1em;
+}
+
+.totopbt{
+    position:fixed;
+    right:20px;
+    bottom: 20px;
+    z-index: 1000000;
+}
+
+.totopbt a{
+    display:block;
+	width:50px;
+	height:50px;
+    border-radius: 50%;
+    text-align: center;
+    line-height:50px;
+    background: var(--textcolor_h);
+    color:var(--white);
+}
+
+.totopbt a:hover{
+    background:var(--themecolor_dark);
+    color:var(--white);
+}
+
+/*footer*/
+footer{
+    clear: both;
+    width: 100%;
+    padding: 50px 0px;
+    text-align: center;
+    font-size: 1rem;
+    color: var(--themecolor_dark);
+}
+
+/*for tablets*/
+@media only screen and (max-width: 1200px) {
+}
+
+/*for mobile*/
+@media only screen and (max-width: 768px) {
+
+body{
+    font-size: 1.3rem;
+}
+
+/*logo*/
+.logo img{
+    width: 30%;
+}
+
+/*menu*/
+.menu{
+	position:absolute;
+	right:20px;
+	top:20px;
+	width:12%;
+	display:block;
+}
+
+.menu:hover{
+	cursor:pointer;
+}
+
+/*nav*/
+nav{
+    flex-direction: column;
+}
+
+nav a{
+    border-top:solid 1px var(--themecolor);
+}
+
+/*swiper*/
+.swiper{
+    height: 60vh;
+}
+
+.swiper-slide h1{
+    top:30%;
+    font-size: 80px;
+}
+
+/*article*/
+.article2{
+    width: 100%;
+    height: 100%;
+	flex-direction: column; 
+}
+
+.rwd{
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.a_left{
+    width: 100%;
+    height: 100%;
+}
+
+.a_right{
+    width: 100%;
+    height: 100%;
+    padding: 6%;
+    text-align: center;
+}
+.a_right h2{
+    font-size: 2rem;
+    text-align: center;
+    padding: 0%;
+    margin: 0px;
+}
+.a_right p{
+    font-size: 18px;
+    margin: 0px;
+    line-height: 1.3;
+}
+
+article{
+    height: auto;
+    flex: none;
+    overflow: hidden;
+}
+
+.content{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/*card*/
+.card{
+	flex: 0 0 calc((100% - 10px *1)/2);
+}
+
+}
