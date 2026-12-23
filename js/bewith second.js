@@ -20,18 +20,18 @@ $(document).ready(function(){
 	$(".list").click(function(){
     $(this).addClass("ch_bg").siblings().removeClass("ch_bg");
     getcon('js/list.json', $(this).data("file"));
-		var _index = $(this).index();
+		var _index = $(this).index();//取得點擊的索引值
 		$(".content").stop(true, true).hide().eq(_index).fadeIn(600); 
 	});
 
 //JSON
 function getcon(filename, type) {
 	
-	$.getJSON(filename, function(data){
+	$.getJSON(filename, function(data){//讀取JSON檔案
 		
 		$(".content").empty();
 		
-		$.each(data, function(index, en){	
+		$.each(data, function(index, en){	//逐筆取出JSON資料
 		
       var html = '<!--card-->';
       html +='<div class="card">';
@@ -39,15 +39,15 @@ function getcon(filename, type) {
       html +='<div class="imgbox">';
       html +='<img src="'+en.image+'">';
       html +='</div>';
-      html +='<h3>'+en.title+'</h3>';
+      html +='<h3>'+en.title+'</h3>';//標題
       html +='<span>'+en.material+'</span><br>';
       html +='<span>'+en.size+'</span><br>';
       html +='<span>'+en.year+'</span><br>';
       html +='</a>';
       html +='</div>' //最後不用分號
 
-      if(en.type == type){
-		    $(".content").append(html);
+      if(en.type == type){//判斷type是否相符
+		    $(".content").append(html);//將資料放入content
 		  }
 		
 		});
